@@ -1,0 +1,13 @@
+[package]
+name = "govee-cli"
+version = "0.0.0"
+edition = "2024"
+description = "Command-line interface for controlling Govee smart lighting devices"
+license = "Apache-2.0"
+repository = "https://github.com/wkusnierczyk/govee-cli"
+keywords = ["govee", "smart-home", "cli", "iot", "lighting"]
+categories = ["command-line-utilities"]
+
+[[bin]]
+name = "govee"
+path = "src/main.rs"
